@@ -1,0 +1,70 @@
+# Python environments
+.venv/
+venv/
+
+# Python bytecode and test/tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*~
+temp/
+tmp/
+
+# Source documents are kept outside Git
+data/raw/**/*.pdf
+data/raw/**/*.PDF
+data/faqs/**/*.pdf
+data/faqs/**/*.PDF
+
+# Generated page extraction, chunks, indexes, and embedding caches
+data/processed/*
+!data/processed/.gitkeep
+data/processed/embeddings/
+artifacts/embeddings/
+artifacts/faiss/
+*.faiss
+*.index
+*.npy
+*.npz
+
+# Downloaded model weights and local model caches
+.cache/huggingface/
+.cache/torch/
+.cache/sentence_transformers/
+.sentence_transformers/
+model_cache/
+*.safetensors
+pytorch_model*.bin
+*.gguf
+*.pt
+*.pth
+*.model
+
+# Resumable candidate-generation cache (evaluation data and reports stay tracked)
+data/evaluation/.generation_cache.jsonl
+data/evaluation/*.tmp
+evaluation/outputs/

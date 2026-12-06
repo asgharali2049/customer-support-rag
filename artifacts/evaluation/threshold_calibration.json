@@ -1,0 +1,212 @@
+{
+  "status": "provisional_ai_assisted",
+  "annotation_method": "AI-assisted",
+  "annotation_review_status": "pending",
+  "metric_status": "provisional_not_human_verified",
+  "validation_path": "data/evaluation/validation.jsonl",
+  "validation_question_scores": [
+    {
+      "question_id": "ax55-a-003",
+      "similarity_score": 0.37384533882141113
+    },
+    {
+      "question_id": "ax55-a-044",
+      "similarity_score": 0.6364548206329346
+    },
+    {
+      "question_id": "ax55-a-021",
+      "similarity_score": 0.5450305342674255
+    },
+    {
+      "question_id": "ax55-p-001",
+      "similarity_score": 0.5391592979431152
+    },
+    {
+      "question_id": "ax55-a-009",
+      "similarity_score": 0.7410473823547363
+    },
+    {
+      "question_id": "ax55-p-018",
+      "similarity_score": 0.4782320559024811
+    },
+    {
+      "question_id": "ax55-a-055",
+      "similarity_score": 0.6152547001838684
+    },
+    {
+      "question_id": "ax55-u-015",
+      "similarity_score": 0.5637820363044739
+    },
+    {
+      "question_id": "ax55-a-039",
+      "similarity_score": 0.6992168426513672
+    },
+    {
+      "question_id": "ax55-p-009",
+      "similarity_score": 0.6722981333732605
+    },
+    {
+      "question_id": "ax55-u-013",
+      "similarity_score": 0.5636526346206665
+    },
+    {
+      "question_id": "ax55-p-013",
+      "similarity_score": 0.7077293395996094
+    },
+    {
+      "question_id": "ax55-a-018",
+      "similarity_score": 0.8187487721443176
+    },
+    {
+      "question_id": "ax55-a-053",
+      "similarity_score": 0.6776711344718933
+    },
+    {
+      "question_id": "ax55-a-040",
+      "similarity_score": 0.6552145481109619
+    },
+    {
+      "question_id": "ax55-a-007",
+      "similarity_score": 0.6132614612579346
+    },
+    {
+      "question_id": "ax55-a-046",
+      "similarity_score": 0.688691258430481
+    },
+    {
+      "question_id": "ax55-u-010",
+      "similarity_score": 0.3986872434616089
+    },
+    {
+      "question_id": "ax55-a-004",
+      "similarity_score": 0.6494375467300415
+    },
+    {
+      "question_id": "ax55-a-043",
+      "similarity_score": 0.5269885659217834
+    },
+    {
+      "question_id": "ax55-p-007",
+      "similarity_score": 0.43933582305908203
+    },
+    {
+      "question_id": "ax55-a-034",
+      "similarity_score": 0.5935404300689697
+    },
+    {
+      "question_id": "ax55-u-001",
+      "similarity_score": 0.5503382682800293
+    },
+    {
+      "question_id": "ax55-u-018",
+      "similarity_score": 0.44816678762435913
+    },
+    {
+      "question_id": "ax55-u-002",
+      "similarity_score": 0.6589536070823669
+    },
+    {
+      "question_id": "ax55-a-045",
+      "similarity_score": 0.6458827257156372
+    },
+    {
+      "question_id": "ax55-a-017",
+      "similarity_score": 0.5603505373001099
+    },
+    {
+      "question_id": "ax55-a-012",
+      "similarity_score": 0.4437669515609741
+    },
+    {
+      "question_id": "ax55-a-059",
+      "similarity_score": 0.6489746570587158
+    },
+    {
+      "question_id": "ax55-p-005",
+      "similarity_score": 0.4782320559024811
+    }
+  ],
+  "selected_threshold": 0.5,
+  "minimum_answer_coverage": 0.7,
+  "selection_metric": "among_thresholds_with_answer_coverage_at_least_0.70: mean_sufficient_evidence_coverage_and_correct_abstention_rate_minus_unsupported_answer_rate",
+  "selection_status": "selected",
+  "validation_metrics": [
+    {
+      "threshold": 0.4,
+      "answer_coverage": 0.9333333333333333,
+      "coverage_eligible": true,
+      "correct_abstention_rate": 0.08333333333333333,
+      "unsupported_answer_rate": 0.39285714285714285,
+      "balanced_accuracy": 0.5138888888888888,
+      "penalized_objective": 0.12103174603174599,
+      "answered_questions": 28,
+      "abstained_questions": 2,
+      "insufficient_evidence_questions": 12,
+      "unanswered_sufficient_evidence_questions": 1
+    },
+    {
+      "threshold": 0.5,
+      "answer_coverage": 0.7666666666666667,
+      "coverage_eligible": true,
+      "correct_abstention_rate": 0.4166666666666667,
+      "unsupported_answer_rate": 0.30434782608695654,
+      "balanced_accuracy": 0.6527777777777778,
+      "penalized_objective": 0.34842995169082125,
+      "answered_questions": 23,
+      "abstained_questions": 7,
+      "insufficient_evidence_questions": 12,
+      "unanswered_sufficient_evidence_questions": 2
+    },
+    {
+      "threshold": 0.6,
+      "answer_coverage": 0.5,
+      "coverage_eligible": false,
+      "correct_abstention_rate": 0.75,
+      "unsupported_answer_rate": 0.2,
+      "balanced_accuracy": 0.7083333333333333,
+      "penalized_objective": 0.5083333333333333,
+      "answered_questions": 15,
+      "abstained_questions": 15,
+      "insufficient_evidence_questions": 12,
+      "unanswered_sufficient_evidence_questions": 6
+    },
+    {
+      "threshold": 0.7,
+      "answer_coverage": 0.1,
+      "coverage_eligible": false,
+      "correct_abstention_rate": 0.9166666666666666,
+      "unsupported_answer_rate": 0.3333333333333333,
+      "balanced_accuracy": 0.5138888888888888,
+      "penalized_objective": 0.18055555555555552,
+      "answered_questions": 3,
+      "abstained_questions": 27,
+      "insufficient_evidence_questions": 12,
+      "unanswered_sufficient_evidence_questions": 16
+    },
+    {
+      "threshold": 0.8,
+      "answer_coverage": 0.03333333333333333,
+      "coverage_eligible": false,
+      "correct_abstention_rate": 1.0,
+      "unsupported_answer_rate": 0.0,
+      "balanced_accuracy": 0.5277777777777778,
+      "penalized_objective": 0.5277777777777778,
+      "answered_questions": 1,
+      "abstained_questions": 29,
+      "insufficient_evidence_questions": 12,
+      "unanswered_sufficient_evidence_questions": 17
+    }
+  ],
+  "test_evaluation": {
+    "path": "data/evaluation/test.jsonl",
+    "threshold": 0.5,
+    "answer_coverage": 0.8714285714285714,
+    "correct_abstention_rate": 0.21428571428571427,
+    "unsupported_answer_rate": 0.36065573770491804,
+    "answered_questions": 61,
+    "abstained_questions": 9,
+    "insufficient_evidence_questions": 28,
+    "unanswered_sufficient_evidence_questions": 3
+  },
+  "note": "Threshold selection used validation data only. AI-assisted annotations with pending review make this selection provisional; human review is required before empirical reporting. Thresholds below the minimum validation answer coverage of 70% are ineligible."
+}

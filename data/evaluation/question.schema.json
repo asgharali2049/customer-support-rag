@@ -1,0 +1,161 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/customer-support-question.schema.json",
+  "title": "Customer Support Evaluation Question",
+  "description": "Annotation format for a document-grounded customer support evaluation question.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "question",
+    "category",
+    "expected_answer",
+    "reference_chunk_ids",
+    "sufficient_evidence",
+    "annotation_rationale",
+    "source_documents",
+    "annotation_method",
+    "review_status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "answerable",
+        "unanswerable",
+        "partial"
+      ]
+    },
+    "expected_answer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reference_chunk_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "sufficient_evidence": {
+      "type": "boolean"
+    },
+    "annotation_rationale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "document_id",
+          "source_filename",
+          "relative_path",
+          "page_number"
+        ],
+        "properties": {
+          "document_id": {"type": "string", "minLength": 1},
+          "source_filename": {"type": "string", "minLength": 1},
+          "relative_path": {"type": "string", "minLength": 1},
+          "page_number": {"type": "integer", "minimum": 1}
+        }
+      }
+    },
+    "annotation_method": {
+      "type": "string",
+      "const": "AI-assisted"
+    },
+    "review_status": {
+      "type": "string",
+      "enum": ["pending", "verified"]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "answerable"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "properties": {
+          "reference_chunk_ids": {
+            "minItems": 1
+          },
+          "source_documents": {
+            "minItems": 1
+          },
+          "sufficient_evidence": {
+            "const": true
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "unanswerable"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "properties": {
+          "source_documents": {
+            "maxItems": 0
+          },
+          "reference_chunk_ids": {
+            "maxItems": 0
+          },
+          "sufficient_evidence": {
+            "const": false
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "partial"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "properties": {
+          "reference_chunk_ids": {
+            "minItems": 1
+          },
+          "source_documents": {
+            "minItems": 1
+          },
+          "sufficient_evidence": {
+            "const": false
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "_template_only": true,
+  "_instructions": "Field scaffold only. Replace every placeholder, remove these instruction fields, validate one finished record against question.schema.json, then place the record in validation.jsonl or test.jsonl. This is not an annotated evaluation example.",
+  "record": {
+    "id": "REPLACE_WITH_UNIQUE_QUESTION_ID",
+    "question": "REPLACE_WITH_HUMAN_VERIFIED_QUESTION",
+    "category": "REPLACE_WITH_answerable_unanswerable_OR_partial",
+    "expected_answer": "REPLACE_WITH_EVIDENCE_GROUNDED_EXPECTED_ANSWER",
+    "reference_chunk_ids": [],
+    "sufficient_evidence": null,
+    "annotation_rationale": "REPLACE_WITH_EVIDENCE_RATIONALE",
+    "source_documents": [
+      {
+        "document_id": "REPLACE_WITH_DOCUMENT_ID",
+        "source_filename": "REPLACE_WITH_SOURCE_FILENAME",
+        "relative_path": "REPLACE_WITH_PROJECT_RELATIVE_PATH",
+        "page_number": 1
+      }
+    ],
+    "annotation_method": "AI-assisted",
+    "review_status": "pending"
+  }
+}
